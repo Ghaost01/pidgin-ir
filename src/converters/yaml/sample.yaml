@@ -1,0 +1,9 @@
+id: 101
+username: pidgin_dev
+active: true
+score: 9.5
+roles:
+  - admin
+  - editor
+profile:
+  bio: Bridging data shapes

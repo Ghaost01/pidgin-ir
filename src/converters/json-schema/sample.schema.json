@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "UserPayload",
+  "type": "object",
+  "required": ["id", "username", "active", "score", "roles", "profile"],
+  "properties": {
+    "id": { "type": "integer", "examples": [101] },
+    "username": { "type": "string", "examples": ["pidgin_dev"] },
+    "active": { "type": "boolean", "examples": [true] },
+    "score": { "type": "number", "examples": [9.5] },
+    "roles": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "profile": {
+      "type": "object",
+      "required": ["bio"],
+      "properties": {
+        "bio": { "type": "string", "examples": ["Bridging data shapes"] }
+      }
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "header": {
+    "tagline": "Convierte datos y esquemas entre formatos al instante",
+    "themeToLight": "Cambiar a modo claro",
+    "themeToDark": "Cambiar a modo oscuro",
+    "themeLight": "Modo claro",
+    "themeDark": "Modo oscuro",
+    "language": "Idioma",
+    "githubRepo": "Ver repositorio en GitHub",
+    "githubStar": "Dar estrella en GitHub",
+    "kofi": "Invítame un café en Ko-fi"
+  },
+  "input": {
+    "title": "Entrada",
+    "paste": "Pegar desde el portapapeles",
+    "reloadSample": "Cargar ejemplo",
+    "placeholder": "Pega aquí tu JSON, XML, TypeScript, HL7, YAML, CSV o JSON Schema...",
+    "pasteError": "No se pudo leer el portapapeles.",
+    "convertError": "Error al convertir la entrada."
+  },
+  "output": {
+    "title": "Salida",
+    "swap": "Invertir formatos",
+    "copy": "Copiar salida",
+    "copied": "Copiado",
+    "placeholder": "La salida generada aparecerá aquí...",
+    "hl7Fallback": "HL7 v2 no es compatible 1:1 con esquemas genéricos: se generó una proyección aproximada con cabecera MSH mínima y segmentos ZIR/ZSB/OBX."
+  },
+  "refiner": {
+    "title": "Reglas y overrides de campos",
+    "reset": "Restaurar",
+    "arrayRoot": "array root",
+    "empty": "Ingresa una entrada válida (JSON, XML, TypeScript, HL7, YAML o CSV) para ajustar sus campos.",
+    "optional": "Opcional",
+    "containerItem": "fila / item[]",
+    "containerArray": "{{name}}[]",
+    "overrideBadge": "{{count}} override",
+    "overrideBadgePlural": "{{count}} overrides"
+  },
+  "faq": {
+    "title": "Preguntas frecuentes (FAQ)",
+    "dataPrivacyQ": "¿Qué pasa con los datos que pego o transformo?",
+    "dataPrivacyA": "Todo se procesa localmente en tu navegador. PidginIR no envía payloads a servidores propios ni realiza peticiones a terceros.",
+    "freeToolQ": "¿Es una herramienta gratuita?",
+    "freeToolA": "Sí, es 100% gratuita y sin registro.",
+    "libraryFutureQ": "¿Puedo instalar PidginIR como librería?",
+    "libraryFutureA": "Por ahora no se publica como librería independiente; está enfocada en el workbench web, con idea de empaquetar el núcleo IR a futuro.",
+    "licenseQ": "¿Qué licencia tiene el proyecto?",
+    "licenseA": "Está bajo licencia MIT. Puedes usar, modificar y redistribuir el código conservando el copyright y la licencia original.",
+    "irHowItWorksQ": "¿Cómo funciona la Representación Intermedia (IR)?",
+    "irHowItWorksA": "La entrada se parsea a un árbol tipado (IRNode), aplicas ajustes en el panel de reglas y overrides, y finalmente se genera el formato de salida."
+  },
+  "footer": {
+    "copyright": "© {{year}} {{owner}} · Licencia MIT",
+    "githubProfile": "Perfil de GitHub de {{owner}}"
+  }
+}

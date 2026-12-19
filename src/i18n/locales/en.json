@@ -1,0 +1,57 @@
+{
+  "header": {
+    "tagline": "Convert data and schemas across formats in an instant",
+    "themeToLight": "Switch to light mode",
+    "themeToDark": "Switch to dark mode",
+    "themeLight": "Light mode",
+    "themeDark": "Dark mode",
+    "language": "Language",
+    "githubRepo": "View repository on GitHub",
+    "githubStar": "Star on GitHub",
+    "kofi": "Buy me a coffee on Ko-fi"
+  },
+  "input": {
+    "title": "Input",
+    "paste": "Paste from clipboard",
+    "reloadSample": "Load sample",
+    "placeholder": "Paste your JSON, XML, TypeScript, HL7, YAML, CSV, or JSON Schema here...",
+    "pasteError": "Could not read from clipboard.",
+    "convertError": "Failed to convert input."
+  },
+  "output": {
+    "title": "Output",
+    "swap": "Swap formats",
+    "copy": "Copy output",
+    "copied": "Copied",
+    "placeholder": "Generated output will appear here...",
+    "hl7Fallback": "HL7 v2 is not 1:1 compatible with generic schemas: a best-effort projection was generated with a minimal MSH header and ZIR/ZSB/OBX segments."
+  },
+  "refiner": {
+    "title": "Field rules and overrides",
+    "reset": "Reset",
+    "arrayRoot": "array root",
+    "empty": "Enter valid input (JSON, XML, TypeScript, HL7, YAML, or CSV) to refine its fields.",
+    "optional": "Optional",
+    "containerItem": "row / item[]",
+    "containerArray": "{{name}}[]",
+    "overrideBadge": "{{count}} override",
+    "overrideBadgePlural": "{{count}} overrides"
+  },
+  "faq": {
+    "title": "Frequently Asked Questions (FAQ)",
+    "dataPrivacyQ": "What happens to the data I paste or transform?",
+    "dataPrivacyA": "Everything runs locally in your browser. PidginIR does not send payloads to backend servers or make third-party requests.",
+    "freeToolQ": "Is it free to use?",
+    "freeToolA": "Yes, it is 100% free with no sign-up required.",
+    "libraryFutureQ": "Can I install PidginIR as a library?",
+    "libraryFutureA": "Not yet; it currently focuses on the web workbench, with packaging the IR core as a library considered for the future.",
+    "licenseQ": "What license does the project use?",
+    "licenseA": "It is licensed under MIT. You can use, modify, and redistribute it while keeping the copyright and license notice.",
+    "irHowItWorksQ": "How does the Intermediate Representation (IR) work?",
+    "irHowItWorksA": "Input is parsed into a typed IRNode tree, adjusted in the field rules and overrides panel, and then emitted into the target format."
+  },
+  "footer": {
+    "copyright": "© {{year}} {{owner}} · MIT License",
+    "githubProfile": "{{owner}} GitHub profile"
+  }
+}

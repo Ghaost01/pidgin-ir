@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pidgin-ir.vercel.app/sitemap.xml
